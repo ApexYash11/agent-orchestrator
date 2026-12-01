@@ -1,0 +1,19 @@
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/stale_transcript_only
+    launcher_test.go:2056: Not ready. Zero messages delivered.
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/non-reviewer_selected
+    launcher_test.go:2056: Not ready. Zero messages delivered.
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/different_reviewer_selected
+    launcher_test.go:2056: Not ready. Zero messages delivered.
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/no_rendered_viewport
+    launcher_test.go:2056: Not ready. Zero messages delivered.
+=== RUN   TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/active_reviewer_selected
+    launcher_test.go:2051: Active reviewer confirmed. Inert message delivered once.
+--- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter (0.13s)
+    --- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/stale_transcript_only (0.03s)
+    --- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/non-reviewer_selected (0.03s)
+    --- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/different_reviewer_selected (0.03s)
+    --- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/no_rendered_viewport (0.03s)
+    --- PASS: TestRestoredOpenCodeReviewerRequiresCurrentPromptFooter/active_reviewer_selected (0.01s)
+PASS
+ok  	github.com/aoagents/agent-orchestrator/backend/internal/review	0.391s
